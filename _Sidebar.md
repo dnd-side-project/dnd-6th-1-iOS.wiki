@@ -1,4 +1,4 @@
-### 🏠 [Home]( https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki)
+### 🏠 [Home](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki)
 
 
 ### 📔 Projects
@@ -7,7 +7,7 @@
 - [유스케이스]() 💡
 - [ERD]() 🧩
 - [Backlog]() 📚
-- [Architecture]() 🏛
+- [Architecture](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Architecture) 🏛
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️

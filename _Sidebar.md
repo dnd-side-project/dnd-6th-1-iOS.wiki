@@ -7,6 +7,7 @@
 - [유스케이스]() 💡
 - [ERD]() 🧩
 - [Backlog]() 📚
+- [Architecture]() 🏛
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️

@@ -8,12 +8,15 @@
 # 👨‍👩‍👧‍👧 완성하조 팀원 소개
 
 👩‍💻👨‍💻 개발팀
-| [최인제](https://github.com/injeChoi)                | [황윤경](https://github.com/yunkyung-Hwang)                | [송은주](https://github.com/Song-EunJu)                | [선다영](https://github.com/dayowoo)                |
+| [최인제](https://github.com/injeChoi) <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/> | [황윤경](https://github.com/yunkyung-Hwang) <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/> | [송은주](https://github.com/Song-EunJu) <img src="https://user-images.githubusercontent.com/44153216/150667497-a66e034e-4146-403f-ac50-724e83b7d820.svg" width="14px;"/> | [선다영](https://github.com/dayowoo) <img src="https://user-images.githubusercontent.com/44153216/150667497-a66e034e-4146-403f-ac50-724e83b7d820.svg" width="14px;"/> |
 | ------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
 | <img src="https://github.com/injeChoi.png" width="100"> | <img src="https://github.com/yunkyung-Hwang.png" width="100"> | <img src="https://github.com/Song-EunJu.png" width="100"> | <img src="https://github.com/dayowoo.png" width="100"> |
 
+
 👩‍🎨 디자인팀
 
+| [손지영]() | [홍수희]() |
+| ------------------- | ------------------- |
 
 <br>
 

@@ -15,7 +15,7 @@
 
 👩‍🎨 디자인팀
 
-| [손지영]() | [홍수희]() |
+| [손지영 ✍️]() | [홍수희 ✍️]() |
 | ------------------- | ------------------- |
 | <img src="https://user-images.githubusercontent.com/44153216/150813518-21abd3cd-83d0-4ddc-b66a-a672fbd0e15e.png" width="100"> | <img src="https://user-images.githubusercontent.com/44153216/150812795-a8c7b3d6-d230-46d1-95d1-19d3f2d5bf9d.png" width="100"> |
 

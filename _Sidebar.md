@@ -30,50 +30,13 @@
 
 ### 🏃🏻‍♂️ Scrums
 <details>
-<summary>1 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
-<summary>2 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
-<summary>3 주차</summary>
-<div markdown="1">
-
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
-</div>
-</details>
-
-<details>
 <summary>4 주차</summary>
 <div markdown="1">
 
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
+- [화요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Tue)<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
 </div>
 </details>
 
@@ -81,10 +44,42 @@
 <summary>5 주차</summary>
 <div markdown="1">
 
-- [1일차]()<br>
-- [2일차]()<br>
-- [3일차]()<br>
-- [4일차]()<br>
-- [5일차]()<br>
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>6 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>7 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
+</div>
+</details>
+
+<details>
+<summary>8 주차</summary>
+<div markdown="1">
+
+- [화요일]()<br>
+- [수요일]()<br>
+- [목요일]()<br>
+- [금요일]()<br>
 </div>
 </details>

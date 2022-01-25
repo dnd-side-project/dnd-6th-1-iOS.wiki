@@ -24,6 +24,6 @@
 ### 🗓 데일리 캘린더
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
-1|[01/24]()|[01/25]()|[01/26]()|[01/27]()|[01/28]()|
+4|[01/24](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[01/25](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Tue)|[01/26]()|[01/27]()|[01/28]()|
 
 

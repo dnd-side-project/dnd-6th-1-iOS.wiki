@@ -2,18 +2,17 @@
 
 
 ### 📔 Projects
-- [디자인]() 🎨
-- [API]() 🔗
+- [디자인](https://www.figma.com/file/FY6xmHrG50lPRgaw88jwWt/DnD_%EC%99%84%EC%84%B1%ED%95%98%EC%A1%B0?node-id=143%3A339) 🎨
+- [API](https://www.notion.so/aaron-lee/API-15659735c0ad4446a03e0f04189beb21) 🔗
 - [유스케이스]() 💡
 - [ERD]() 🧩
-- [Backlog]() 📚
+- [Backlog](https://www.notion.so/aaron-lee/da3697d0578b43d0b98649ce34450639) 📚
 - [Architecture](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Architecture) 🏛
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️
-- [컨벤션]() 📐
+- [컨벤션](https://www.notion.so/aaron-lee/Swift-Convention-747220c69fee4c10be0e5df6b55ad197) 📐
 - [개발 문화]() 🗣
-- [테스트]()🧑‍🔬
 
 ### 🤯 Trouble Shootings
 - etc

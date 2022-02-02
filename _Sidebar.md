@@ -36,7 +36,7 @@
 - [화요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Tue)<br>
 - [수요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Wed)<br>
 - [목요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Thu)<br>
-- [금요일]()<br>
+- [금요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week4_Fri)<br>
 </div>
 </details>
 

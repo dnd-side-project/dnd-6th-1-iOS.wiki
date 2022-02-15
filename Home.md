@@ -1,6 +1,8 @@
 # ITZZA (잊자)
 
-(앱 아이콘)
+<img src = "https://user-images.githubusercontent.com/44153216/153990202-3ce89b82-3014-4802-9b4e-5fb81104156a.png" width = "200"/>
+
+<br>
 
 > ITZZA의 Wiki입니다 🤓 <br>
 > 개발기간: 2022.01 ~ ing

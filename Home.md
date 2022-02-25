@@ -1,6 +1,6 @@
 # ITZZA (잊자)
 
-<img src = "https://user-images.githubusercontent.com/44153216/153990202-3ce89b82-3014-4802-9b4e-5fb81104156a.png" width = "200"/>
+<img src = "https://user-images.githubusercontent.com/44153216/155716400-229b699f-21bb-4df7-8f96-dfeda7f26e27.png" width = "300"/>
 
 <br>
 

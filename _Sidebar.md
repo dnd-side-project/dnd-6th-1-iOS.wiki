@@ -11,7 +11,8 @@
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️
-- [컨벤션](https://www.notion.so/aaron-lee/Swift-Convention-747220c69fee4c10be0e5df6b55ad197) 📐
+- [Swift 컨벤션](https://www.notion.so/aaron-lee/Swift-Convention-747220c69fee4c10be0e5df6b55ad197) 📐
+- [TS 컨벤션](https://www.notion.so/aaron-lee/TypeScript-Convention-6c921f7eb26146de8935a71d05a4542c) 📐
 - [개발 문화]() 🗣
 
 ### 🤯 Trouble Shootings

@@ -30,5 +30,5 @@
 5|[01/31](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[02/01](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Tue)|[02/02](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Wed)|[02/03](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Thu)|[02/04](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week5_Fri)|
 6|[02/07]()|[02/08]()|[02/09]()|[02/10]()|[02/11]()|
 7|[02/14]()|[02/15]()|[02/16]()|[02/17]()|[02/18]()|
-8|[02/21]()|[02/22]()|[02/23]()|[02/24]()|[02/25]()|
+8|[02/21](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[02/22](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Tue)|[02/23](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Wed)|[02/24](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Thur)|[02/25](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Fri)|
 

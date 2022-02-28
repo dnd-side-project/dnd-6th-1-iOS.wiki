@@ -13,6 +13,7 @@
 - [그라운드 룰]() ⛳️
 - [Swift 컨벤션](https://www.notion.so/aaron-lee/Swift-Convention-747220c69fee4c10be0e5df6b55ad197) 📐
 - [TS 컨벤션](https://www.notion.so/aaron-lee/TypeScript-Convention-6c921f7eb26146de8935a71d05a4542c) 📐
+- [Git 컨벤션](https://www.notion.so/aaron-lee/Git-Management-fbd67839722a460995c2ef098a4a1158) 🐱
 - [개발 문화]() 🗣
 
 ### 🤯 Trouble Shootings

@@ -79,9 +79,9 @@
 <summary>8 주차</summary>
 <div markdown="1">
 
-- [화요일]()<br>
-- [수요일]()<br>
-- [목요일]()<br>
-- [금요일]()<br>
+- [화요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Tue)<br>
+- [수요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Wed)<br>
+- [목요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Thur)<br>
+- [금요일](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/Week8_Fri)<br>
 </div>
 </details>

@@ -21,6 +21,7 @@
 
 ### ✏️ Tech Posts
 - [FSCalender](https://snowee.tistory.com/30)
+- [Grouped TableView Section Header 커스텀하기](https://nowios.tistory.com/entry/Grouped-Table-View-Section-Header-%EC%BB%A4%EC%8A%A4%ED%85%80)
 
 ### 👨‍👩‍👧‍👧 Meetings
 - [3주차 스프린트](https://github.com/dnd-side-project/dnd-6th-1-iOS/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)

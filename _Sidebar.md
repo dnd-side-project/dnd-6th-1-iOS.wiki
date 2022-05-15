@@ -17,7 +17,7 @@
 - [개발 문화]() 🗣
 
 ### 🤯 Trouble Shootings
-- etc
+- [Grouped Table View Section Header 커스텀](https://nowios.tistory.com/entry/Grouped-Table-View-Section-Header-%EC%BB%A4%EC%8A%A4%ED%85%80)
 
 ### ✏️ Tech Posts
 - [FSCalender](https://snowee.tistory.com/30)
